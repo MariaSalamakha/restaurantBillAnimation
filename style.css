@@ -1,0 +1,98 @@
+body {
+    background-image: url(PartyFive.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: #9DB2BF;
+    min-height: 100vh;
+    background-position: center;
+}
+#container {
+    background-color: rgba(255, 175, 69, 0.7);
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height: 700px;
+    border-radius: 40px;
+    margin: 10px;
+    padding: 10px;
+    opacity: 0;
+}
+h1 {
+    /*font-family: 'Simplicity', sans-serif;*/
+    font-family: "Sacramento", serif;
+    font-size: 55px;
+    color: #5F0F40;
+    margin-bottom: -20px;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+form {
+    margin: 10px;
+    padding: 10px;
+}
+p, span, input, select, button  {
+    font-family: "Fauna One", serif;
+}
+p, span {
+    color: #451952;
+    font-weight: bold;
+}
+.totalAmountStyle {
+    color: #343131;
+}
+#showTotalAmountToPay {
+    display: flex;
+}
+#showAmountFood, #showAmountFood, #showAmountDesserts, #showAmountTotal {
+    font-family: "Fauna One", serif;
+    background-color: #FEF3E2;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+    margin: 5px;
+    font-size: 14px;
+}
+input {
+    padding: 5px;
+}
+#sumButton {
+    background-color: #441752;
+    color: #FEF3E2;
+    border-radius: 10px;
+    border: none;
+    padding: 5px;
+    margin: 10px;
+}
+#dateButton {
+    color: #FEF3E2;
+    border-radius: 10px;
+    border: none;
+    padding: 5px;
+    margin: 10px;
+    background-color: #D74B76;
+}
+#dateOptions {
+    margin: 5px;
+    padding: 5px;
+    border-radius: 10px;
+    display: none;
+}
+.center {
+    align-self: center;
+    opacity: 0;
+}
+@media all and(max-width:500px) {
+    h1 {
+        font-size: 20px;
+    }
+    #container {
+        width: 200px;
+        height: 500px;
+        border-radius: 20px;
+        margin: 7px;
+        padding: 5px;
+    }
+    p, span, input, select, button  {
+        font-size: 10px;
+    }
+}
